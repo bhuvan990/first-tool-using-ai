@@ -1,0 +1,6 @@
+{
+  "laptop": { "name": "ProBook 14", "price": 899.99, "currency": "EUR", "in_stock": true },
+  "mouse": { "name": "Ergo Wireless Mouse", "price": 39.50, "currency": "EUR", "in_stock": true },
+  "keyboard": { "name": "Mechanical Keyboard TKL", "price": 119.00, "currency": "EUR", "in_stock": false },
+  "monitor": { "name": "27-inch 4K Display", "price": 349.00, "currency": "EUR", "in_stock": true }
+}
